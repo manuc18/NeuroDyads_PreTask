@@ -1,0 +1,7 @@
+# Raw EDF files are not committed to version control (participant data).
+# Place the two EDF files here before running the pipeline:
+#   data/Speaker.edf
+#   data/Listener.edf
+#
+# Data source: https://alabama.box.com/s/gjdws83el45i1f99wt5qvmcmaspazpfe
+# (ML4SCI NeuroDyads GSoC 2026 pre-task dataset)
